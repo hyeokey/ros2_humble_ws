@@ -1,0 +1,7 @@
+build/
+install/
+log/
+PX4-Autopilot/
+.vscode/
+__pycache__/
+*.pyc
